@@ -3,9 +3,9 @@ entries:
   authentication-service:
   - apiVersion: v1
     appVersion: 0.0.1
-    created: "2026-12-01T08:14:57.606832782Z"
+    created: "2026-12-01T08:18:08.223743137Z"
     description: Authentication Service Helm chart for Kubernetes
-    digest: 85e68c29bd6d01255b7c29eac57016eea6b46123d1ece7d7d90ccc2a49db7db8
+    digest: 7ef935871329fc37f240938d45d71a9c61be98b59cc8e39b072fd47177cb9724
     home: https://github.com/yoanyombapro1234/FeelGuuds
     keywords:
     - docker-compose.keratin_authn
@@ -22,9 +22,9 @@ entries:
   feelguuds-platform:
   - apiVersion: v1
     appVersion: 0.0.1
-    created: "2026-12-01T08:14:57.607887008Z"
+    created: "2026-12-01T08:18:08.224964486Z"
     description: Feelguuds Platforn Helm chart for Kubernetes
-    digest: dcb264ca0124cdcd0fdb6616355969f75c46a952c21edaeffeef2b531c2a7eb0
+    digest: dfbb8f287c4c2fae58266c0f0c6fd73245bf05193ecb4316e03fa63fbafa5bad
     home: https://github.com/yoanyombapro1234/FeelGuuds
     icon: https://raw.githubusercontent.com/stefanprodan/podinfo/gh-pages/cuddle_clap.gif
     keywords:
@@ -39,4 +39,4 @@ entries:
     urls:
     - https://yoanyombapro1234.github.io/FeelguudsPlatform/charts/feelguuds-platform-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-01T08:14:57.60503758Z"
+generated: "2026-12-01T08:18:08.222510617Z"
